@@ -3,27 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Homie</title>
+  <title>HOMIEE</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   
-  <header class="main-header">
-    <div class="logo">
-      <a href="index.html#main-page" class="logo-text">HOMIE</a>
-    </div>
+  <header>
+    <nav>
+      <div class="logo">HOMIE</div>
 
-    <div class="nav-right-controls">
-      <div class="hamburger" id="hamburger-btn">☰</div>
-    </div>
-
-    <nav id="nav-menu" class="main-nav">
-      <ul>
-        <li><a href="index.html#main-page" class="nav-link">Home</a></li>
-        <li><a href="index.html#about-me" class="nav-link">About</a></li>
-        <li><a href="index.html#interest" class="nav-link">Games</a></li>
-        <li class="mobile-only"><a href="#footer-contact" class="nav-link">Contact</a></li>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#games">Games</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
+
+      
+      <div class="hamburger" id="hamburger">
+        <span>—</span>
+        <span>—</span>
+        <span>—</span>
+      </div>
     </nav>
   </header>
+
+  <!-- Main Body Content -->
+  <main>
+
+    <!-- Home / Hero Section -->
+    <section id="home">
+      <h1>Hi, I'm [Pangalan Niya]</h1>
+      <p>Blah blah short tagline o intro tungkol sa kanya.</p>
+      <a href="#about">Explore</a>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about">
+      <div class="profile-image">
+        <img src="profile.jpg" alt="Profile Picture">
+      </div>
+      <div class="about-description">
+        <h2>About Me</h2>
+        <p>Blah blah blah description tungkol sa sarili niya. Dito ilalagay ang maikling kwento kung sino siya at ano ang hilig niya.</p>
+        <p>Blah blah blah pangalawang paragraph para sa dagdag na details.</p>
+      </div>
+    </section>
+
+    <!-- Games / Content Section -->
+    <section id="games">
+      <h2>Games & Hobbies</h2>
+
+      <div class="content-item">
+        <h3>Mobile Legends</h3>
+        <p>Blah blah blah content tungkol sa ML (hal. main hero, rank, etc.).</p>
+      </div>
+
+      <div class="content-item">
+        <h3>Valorant</h3>
+        <p>Blah blah blah content tungkol sa Valo (hal. main agent, favorite gun, etc.).</p>
+      </div>
+
+      <div class="content-item">
+        <h3>Other Hobbies</h3>
+        <p>Blah blah blah content para sa iba pang hilig niya.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer / Contact Section -->
+  <footer id="contact">
+    <h2>Contact Me</h2>
+    <ul>
+      <li><a href="https://m.me" target="_blank">Messenger</a></li>
+      <li><a href="mailto:example@email.com">Email</a></li>
+      <li><a href="https://tiktok.com" target="_blank">TikTok</a></li>
+    </ul>
+    <p>&copy; 2026 [Pangalan Niya]. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
