@@ -109,12 +109,15 @@ nav {
 }
 
 .profile-image img {
+  display: block;
   width: 230px;
   height: 230px;
   border-radius: 50%;
   object-fit: cover;
   border: 3px solid #96b89d;
+  background-color: #26332b;
 }
+
 
 .about-description {
   max-width: 550px;
