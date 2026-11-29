@@ -46,7 +46,47 @@ nav {
 .nav-links a {
   text-decoration: none;
   color: #d5dfd8;
-  font-weight: 500;
+  font-w@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 115%;
+    right: 6%;
+    width: 210px;
+    background-color: #18201b;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.5rem 1.2rem;
+    gap: 1.1rem;
+    border-radius: 16px;
+    border: 1px solid #26332b;
+    outline: 1.5px dashed #96b89d;
+    outline-offset: -7px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    border-bottom: 1.5px solid #96b89d;
+    padding-bottom: 3px;
+  }
+
+  #home h1 {
+    font-size: 2.2rem;
+  }
+
+  #about {
+    text-align: center;
+  }
+}
+eight: 500;
   transition: color 0.2s ease;
 }
 
