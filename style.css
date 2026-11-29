@@ -145,6 +145,8 @@ nav {
 }
 
 .content-item {
+  display: block;
+  text-decoration: none;
   background-color: #18201b;
   border: 1px solid #26332b;
   border-radius: 12px;
@@ -153,6 +155,7 @@ nav {
   text-align: left;
   transition: border-color 0.2s ease;
 }
+
 
 .content-item:hover {
   border-color: #7a9980;
