@@ -27,6 +27,7 @@ nav {
   padding: 1.2rem 8%;
   max-width: 1100px;
   margin: 0 auto;
+  position: relative;
 }
 
 .logo-text {
@@ -46,47 +47,7 @@ nav {
 .nav-links a {
   text-decoration: none;
   color: #d5dfd8;
-  font-w@media (max-width: 768px) {
-  .hamburger {
-    display: block;
-  }
-
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 115%;
-    right: 6%;
-    width: 210px;
-    background-color: #18201b;
-    flex-direction: column;
-    align-items: center;
-    padding: 1.5rem 1.2rem;
-    gap: 1.1rem;
-    border-radius: 16px;
-    border: 1px solid #26332b;
-    outline: 1.5px dashed #96b89d;
-    outline-offset: -7px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
-  }
-
-  .nav-links.active {
-    display: flex;
-  }
-
-  .nav-links a {
-    border-bottom: 1.5px solid #96b89d;
-    padding-bottom: 3px;
-  }
-
-  #home h1 {
-    font-size: 2.2rem;
-  }
-
-  #about {
-    text-align: center;
-  }
-}
-eight: 500;
+  font-weight: 500;
   transition: color 0.2s ease;
 }
 
@@ -158,7 +119,6 @@ eight: 500;
   background-color: #26332b;
 }
 
-
 .about-description {
   max-width: 550px;
 }
@@ -198,7 +158,6 @@ eight: 500;
   text-align: left;
   transition: border-color 0.2s ease;
 }
-
 
 .content-item:hover {
   border-color: #7a9980;
@@ -242,38 +201,6 @@ footer#contact a {
 footer#contact a:hover {
   background-color: #26332b;
   color: #e6ece8;
-}
-
-@media (max-width: 768px) {
-  .hamburger {
-    display: block;
-  }
-
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    background-color: #18201b;
-    flex-direction: column;
-    align-items: center;
-    padding: 1.5rem 0;
-    gap: 1.2rem;
-    border-bottom: 1px solid #26332b;
-  }
-
-  .nav-links.active {
-    display: flex;
-  }
-
-  #home h1 {
-    font-size: 2.2rem;
-  }
-
-  #about {
-    text-align: center;
-  }
 }
 
 .back-btn {
@@ -359,6 +286,45 @@ footer#contact a:hover {
 }
 
 @media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 115%;
+    right: 6%;
+    width: 210px;
+    background-color: #18201b;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.5rem 1.2rem;
+    gap: 1.1rem;
+    border-radius: 16px;
+    border: 1px solid #26332b;
+    outline: 1.5px dashed #96b89d;
+    outline-offset: -7px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    border-bottom: 1.5px solid #96b89d;
+    padding-bottom: 3px;
+  }
+
+  #home h1 {
+    font-size: 2.2rem;
+  }
+
+  #about {
+    text-align: center;
+  }
+
   .heroes-grid {
     grid-template-columns: 1fr;
   }
